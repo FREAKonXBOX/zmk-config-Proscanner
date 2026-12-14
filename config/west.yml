@@ -15,7 +15,7 @@ manifest:
     import: app/west.yml
   - name: zmk-totem-module
     remote: freakonxbox
-    revision: 8f292628edc60a9196a18112af004d67aa573831
+    revision: main
   - name: prospector-zmk-module
     remote: freakonxbox
     revision: eba943c829c4b72a60b50bbd2e21b23999e7169c
