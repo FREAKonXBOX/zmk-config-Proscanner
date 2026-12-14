@@ -5,7 +5,7 @@ manifest:
   - name: FREAKonXBOX
     url-base: https://github.com/freakonxbox
   - name: prospector
-    url-base: https://github.com/FREAKonXBOX
+    url-base: https://github.com/freakonxbox
   - name: zzeneg
     url-base: https://github.com/zzeneg
   - name: srwi
@@ -14,7 +14,10 @@ manifest:
   - name: zmk
     remote: zmkfirmware
     revision: main
-    import: app/west.yml 
+    import: app/west.yml
+  - name: zmk-totem-module
+    remote: freakonxbox
+    revision: main
   - name: prospector-zmk-module
     remote: prospector
     revision: v2.2.3
