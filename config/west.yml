@@ -18,7 +18,7 @@ manifest:
     revision: main
   - name: prospector-zmk-module
     remote: freakonxbox
-    revision: eba943c829c4b72a60b50bbd2e21b23999e7169c
+    revision: 0c2d52d5c65abac2d51168e0dfffc9aa9b896062
     path: modules/prospector-zmk-module
   - name: zmk-raw-hid
     remote: zzeneg
