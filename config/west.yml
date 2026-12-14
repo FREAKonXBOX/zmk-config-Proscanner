@@ -2,7 +2,7 @@ manifest:
   remotes:
   - name: zmkfirmware
     url-base: https://github.com/zmkfirmware
-  - name: FREAKonXBOX
+  - name: freakonxbox
     url-base: https://github.com/freakonxbox
   - name: zzeneg
     url-base: https://github.com/zzeneg
@@ -15,10 +15,10 @@ manifest:
     import: app/west.yml
   - name: zmk-totem-module
     remote: freakonxbox
-    revision: main
+    revision: c8fe7d29e82738137f7aa93a39982de40574be40
   - name: prospector-zmk-module
     remote: freakonxbox
-    revision: v2.2.3
+    revision: eba943c829c4b72a60b50bbd2e21b23999e7169c
     path: modules/prospector-zmk-module
   - name: zmk-raw-hid
     remote: zzeneg
