@@ -4,8 +4,6 @@ manifest:
     url-base: https://github.com/zmkfirmware
   - name: FREAKonXBOX
     url-base: https://github.com/freakonxbox
-  - name: prospector
-    url-base: https://github.com/freakonxbox
   - name: zzeneg
     url-base: https://github.com/zzeneg
   - name: srwi
