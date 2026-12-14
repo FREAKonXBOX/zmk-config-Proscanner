@@ -19,7 +19,7 @@ manifest:
     remote: freakonxbox
     revision: main
   - name: prospector-zmk-module
-    remote: prospector
+    remote: freakonxbox
     revision: v2.2.3
     path: modules/prospector-zmk-module
   - name: zmk-raw-hid
